@@ -19,6 +19,18 @@ export default buildConfig({
     importMap: {
       baseDir: path.resolve(dirname),
     },
+    components: {
+      views: {
+        createOrder: {
+          path: '/test',
+          Component: './components/admin/create-order',
+          meta: {
+            title: 'Create Order',
+            description: 'Create a new order',
+          }
+        }
+      }
+    },
   },
   collections: [Users, Media],
   editor: lexicalEditor(),
